@@ -1,0 +1,1559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>James Hartley | Luxury Real Estate — Austin, TX</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --stone: #1c1a17;
+  --stone-mid: #2e2b26;
+  --stone-light: #4a4640;
+  --cream: #f5f0e8;
+  --cream-dark: #ede7d9;
+  --sand: #c8b89a;
+  --sand-light: #ddd0bb;
+  --white: #fdfcfa;
+  --text: #1c1a17;
+  --text-muted: #7a7268;
+  --border: #e2d9cc;
+  --accent: #8b6914;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+/* ── NAV ── */
+nav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  z-index: 1000;
+  background: rgba(28,26,23,0.96);
+  backdrop-filter: blur(12px);
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6%;
+  border-bottom: 1px solid rgba(200,184,154,0.15);
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+}
+
+.logo-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--cream);
+  letter-spacing: 0.5px;
+  line-height: 1.1;
+}
+
+.logo-tag {
+  font-size: 9px;
+  font-weight: 500;
+  color: var(--sand);
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 36px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: rgba(245,240,232,0.65);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.5px;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover { color: var(--sand); }
+
+.nav-cta {
+  background: transparent !important;
+  color: var(--sand) !important;
+  border: 1px solid var(--sand) !important;
+  padding: 8px 20px !important;
+  border-radius: 2px !important;
+  font-size: 12px !important;
+  font-weight: 500 !important;
+  letter-spacing: 1px !important;
+  text-transform: uppercase !important;
+  transition: all 0.2s !important;
+}
+
+.nav-cta:hover {
+  background: var(--sand) !important;
+  color: var(--stone) !important;
+}
+
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.hamburger span {
+  display: block;
+  width: 22px; height: 1.5px;
+  background: var(--cream);
+  transition: all 0.3s;
+}
+
+/* ── HERO ── */
+#home {
+  min-height: 100vh;
+  background: var(--stone);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding-top: 70px;
+  overflow: hidden;
+}
+
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 80px 6% 80px 6%;
+  position: relative;
+}
+
+.hero-left::after {
+  content: '';
+  position: absolute;
+  top: 20%; bottom: 20%;
+  right: 0;
+  width: 1px;
+  background: linear-gradient(to bottom, transparent, rgba(200,184,154,0.3), transparent);
+}
+
+.hero-eyebrow {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--sand);
+  margin-bottom: 28px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hero-eyebrow::before {
+  content: '';
+  display: block;
+  width: 32px;
+  height: 1px;
+  background: var(--sand);
+}
+
+.hero-h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(44px, 5.5vw, 72px);
+  font-weight: 300;
+  color: var(--cream);
+  line-height: 1.1;
+  margin-bottom: 28px;
+  letter-spacing: -0.5px;
+}
+
+.hero-h1 em {
+  font-style: italic;
+  color: var(--sand);
+}
+
+.hero-sub {
+  font-size: 15px;
+  color: rgba(245,240,232,0.55);
+  line-height: 1.8;
+  max-width: 400px;
+  margin-bottom: 44px;
+  font-weight: 300;
+}
+
+.hero-btns {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.btn-primary {
+  background: var(--sand);
+  color: var(--stone);
+  padding: 14px 32px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 2px;
+  transition: all 0.2s;
+  border: 1px solid var(--sand);
+}
+
+.btn-primary:hover {
+  background: var(--sand-light);
+  transform: translateY(-1px);
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--cream);
+  padding: 14px 32px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  text-decoration: none;
+  border-radius: 2px;
+  border: 1px solid rgba(245,240,232,0.2);
+  transition: all 0.2s;
+}
+
+.btn-ghost:hover {
+  border-color: rgba(245,240,232,0.5);
+}
+
+.hero-stats {
+  display: flex;
+  gap: 40px;
+  margin-top: 56px;
+  padding-top: 40px;
+  border-top: 1px solid rgba(200,184,154,0.15);
+}
+
+.stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 36px;
+  font-weight: 300;
+  color: var(--sand);
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: rgba(245,240,232,0.4);
+  margin-top: 4px;
+}
+
+/* Hero right — property showcase */
+.hero-right {
+  position: relative;
+  background: var(--stone-mid);
+  overflow: hidden;
+}
+
+.hero-property-stack {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero-prop-main {
+  flex: 1;
+  background: linear-gradient(160deg, #2a2820 0%, #1a1a14 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Architectural line art as hero visual */
+.arch-visual {
+  width: 100%;
+  height: 100%;
+  opacity: 0.18;
+}
+
+.hero-prop-badge {
+  position: absolute;
+  bottom: 28px;
+  left: 28px;
+  right: 28px;
+  background: rgba(28,26,23,0.92);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(200,184,154,0.2);
+  border-radius: 3px;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.prop-badge-address {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--cream);
+  margin-bottom: 4px;
+}
+
+.prop-badge-detail {
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 0.5px;
+}
+
+.prop-badge-price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 300;
+  color: var(--sand);
+  white-space: nowrap;
+}
+
+/* ── FEATURED LISTINGS ── */
+#listings {
+  background: var(--cream);
+  padding: 100px 6%;
+}
+
+.section-eyebrow {
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.section-eyebrow::before {
+  content: '';
+  display: block;
+  width: 28px; height: 1px;
+  background: var(--accent);
+}
+
+.section-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(32px, 4vw, 50px);
+  font-weight: 300;
+  color: var(--stone);
+  line-height: 1.15;
+  margin-bottom: 52px;
+  letter-spacing: -0.3px;
+}
+
+.listings-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.listing-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  overflow: hidden;
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.listing-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 60px rgba(28,26,23,0.12);
+  border-color: var(--sand);
+}
+
+.listing-visual {
+  height: 200px;
+  position: relative;
+  overflow: hidden;
+}
+
+.listing-visual svg {
+  width: 100%;
+  height: 100%;
+}
+
+.listing-tag {
+  position: absolute;
+  top: 16px; left: 16px;
+  background: var(--stone);
+  color: var(--sand);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 5px 10px;
+  border-radius: 1px;
+}
+
+.listing-tag.sold {
+  background: #5a3e28;
+  color: #e8c98a;
+}
+
+.listing-body { padding: 24px; }
+
+.listing-price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 400;
+  color: var(--stone);
+  margin-bottom: 6px;
+}
+
+.listing-address {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-bottom: 18px;
+  line-height: 1.4;
+}
+
+.listing-specs {
+  display: flex;
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+.spec-item {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12px;
+  color: var(--stone-light);
+  font-weight: 500;
+}
+
+.spec-icon { font-size: 13px; }
+
+/* ── ABOUT ── */
+#about {
+  background: var(--stone);
+  padding: 100px 6%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+.about-left {}
+
+.about-card-wrap {
+  position: relative;
+}
+
+.about-agent-card {
+  background: var(--stone-mid);
+  border: 1px solid rgba(200,184,154,0.15);
+  border-radius: 3px;
+  padding: 40px;
+  position: relative;
+}
+
+.about-agent-card::before {
+  content: '"';
+  position: absolute;
+  top: -10px; left: 32px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 120px;
+  color: var(--sand);
+  opacity: 0.15;
+  line-height: 1;
+}
+
+.agent-initials {
+  width: 72px; height: 72px;
+  background: linear-gradient(135deg, var(--sand), var(--accent));
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--stone);
+  margin-bottom: 20px;
+}
+
+.agent-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: var(--cream);
+  margin-bottom: 4px;
+}
+
+.agent-title {
+  font-size: 11px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--sand);
+  margin-bottom: 24px;
+}
+
+.agent-bio {
+  font-size: 14px;
+  color: rgba(245,240,232,0.55);
+  line-height: 1.8;
+  font-weight: 300;
+}
+
+.about-right {}
+
+.about-right .section-eyebrow { color: var(--sand); }
+.about-right .section-eyebrow::before { background: var(--sand); }
+.about-right .section-title { color: var(--cream); margin-bottom: 24px; }
+
+.about-text {
+  font-size: 15px;
+  color: rgba(245,240,232,0.6);
+  line-height: 1.8;
+  margin-bottom: 16px;
+  font-weight: 300;
+}
+
+.credentials {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cred {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  font-size: 13px;
+  color: rgba(245,240,232,0.65);
+}
+
+.cred-mark {
+  width: 20px; height: 20px;
+  background: rgba(200,184,154,0.15);
+  border: 1px solid rgba(200,184,154,0.3);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+  font-size: 10px;
+  color: var(--sand);
+}
+
+/* ── SERVICES ── */
+#services {
+  background: var(--cream-dark);
+  padding: 100px 6%;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: var(--border);
+  border: 1px solid var(--border);
+  border-radius: 3px;
+  overflow: hidden;
+  margin-top: 52px;
+}
+
+.service-cell {
+  background: var(--white);
+  padding: 40px 36px;
+  transition: background 0.2s;
+}
+
+.service-cell:hover { background: var(--cream); }
+
+.service-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 40px;
+  font-weight: 300;
+  color: var(--sand-light);
+  line-height: 1;
+  margin-bottom: 20px;
+}
+
+.service-name {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px;
+  font-weight: 400;
+  color: var(--stone);
+  margin-bottom: 12px;
+  line-height: 1.2;
+}
+
+.service-desc {
+  font-size: 13px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
+
+.service-price-tag {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--accent);
+  padding: 5px 12px;
+  background: rgba(139,105,20,0.08);
+  border: 1px solid rgba(139,105,20,0.2);
+  border-radius: 2px;
+  display: inline-block;
+}
+
+/* ── TESTIMONIALS ── */
+#testimonials {
+  background: var(--white);
+  padding: 100px 6%;
+}
+
+.testi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 52px;
+}
+
+.testi-card {
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  padding: 36px 32px;
+  position: relative;
+  transition: border-color 0.2s;
+}
+
+.testi-card:hover { border-color: var(--sand); }
+
+.quote-mark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 60px;
+  color: var(--sand-light);
+  line-height: 0.8;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.testi-text {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 18px;
+  font-weight: 300;
+  font-style: italic;
+  color: var(--stone);
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.testi-author {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.testi-avatar {
+  width: 38px; height: 38px;
+  background: var(--stone);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--sand);
+}
+
+.testi-name {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--stone);
+}
+
+.testi-detail {
+  font-size: 11px;
+  color: var(--text-muted);
+  letter-spacing: 0.3px;
+}
+
+.stars {
+  color: var(--accent);
+  font-size: 12px;
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+}
+
+/* ── CONTACT ── */
+#contact {
+  background: var(--stone);
+  padding: 100px 6%;
+}
+
+.contact-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 80px;
+  align-items: start;
+}
+
+.contact-left .section-eyebrow { color: var(--sand); }
+.contact-left .section-eyebrow::before { background: var(--sand); }
+.contact-left .section-title { color: var(--cream); margin-bottom: 24px; }
+
+.contact-intro {
+  font-size: 15px;
+  color: rgba(245,240,232,0.55);
+  line-height: 1.8;
+  font-weight: 300;
+  margin-bottom: 40px;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.contact-icon-wrap {
+  width: 44px; height: 44px;
+  border: 1px solid rgba(200,184,154,0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  flex-shrink: 0;
+}
+
+.contact-detail-text {
+  font-size: 14px;
+  color: rgba(245,240,232,0.65);
+  line-height: 1.4;
+}
+
+.contact-detail-text a {
+  color: var(--sand);
+  text-decoration: none;
+}
+
+/* Form */
+.contact-form {
+  background: var(--cream);
+  border-radius: 3px;
+  padding: 44px;
+}
+
+.form-heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 400;
+  color: var(--stone);
+  margin-bottom: 6px;
+}
+
+.form-sub {
+  font-size: 13px;
+  color: var(--text-muted);
+  margin-bottom: 28px;
+}
+
+.frow {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.fg {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.fg label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--stone-light);
+}
+
+.fg input,
+.fg select,
+.fg textarea {
+  border: 1px solid var(--border);
+  border-radius: 2px;
+  padding: 12px 14px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  color: var(--text);
+  background: var(--white);
+  transition: border-color 0.2s;
+  outline: none;
+  width: 100%;
+}
+
+.fg input:focus,
+.fg select:focus,
+.fg textarea:focus {
+  border-color: var(--stone);
+}
+
+.fg input.error,
+.fg select.error { border-color: #b33a3a; }
+
+.err-msg {
+  font-size: 11px;
+  color: #b33a3a;
+  display: none;
+}
+
+.err-msg.show { display: block; }
+
+.fg textarea { resize: vertical; min-height: 100px; }
+
+.form-submit {
+  width: 100%;
+  background: var(--stone);
+  color: var(--cream);
+  border: none;
+  padding: 15px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.2s;
+  margin-top: 4px;
+}
+
+.form-submit:hover {
+  background: var(--stone-mid);
+  transform: translateY(-1px);
+}
+
+/* Confirmation */
+.form-confirm {
+  display: none;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.form-confirm.show { display: block; }
+
+.confirm-ring {
+  width: 64px; height: 64px;
+  border: 2px solid var(--accent);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 20px;
+  font-size: 24px;
+  color: var(--accent);
+}
+
+.confirm-title {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px;
+  font-weight: 400;
+  color: var(--stone);
+  margin-bottom: 10px;
+}
+
+.confirm-text {
+  font-size: 14px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.confirm-text strong { color: var(--stone); }
+
+.reset-btn {
+  margin-top: 24px;
+  background: transparent;
+  border: 1px solid var(--stone);
+  color: var(--stone);
+  padding: 9px 22px;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.reset-btn:hover { background: var(--stone); color: var(--cream); }
+
+/* ── FOOTER ── */
+footer {
+  background: #131210;
+  padding: 56px 6% 32px;
+  border-top: 1px solid rgba(200,184,154,0.1);
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 48px;
+  margin-bottom: 48px;
+}
+
+.footer-brand-text {
+  font-size: 13px;
+  color: rgba(245,240,232,0.35);
+  line-height: 1.7;
+  margin-top: 14px;
+  font-weight: 300;
+}
+
+.footer-col h5 {
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: var(--sand);
+  margin-bottom: 18px;
+}
+
+.footer-col ul { list-style: none; }
+
+.footer-col ul li {
+  margin-bottom: 10px;
+}
+
+.footer-col ul li a {
+  font-size: 13px;
+  color: rgba(245,240,232,0.4);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-col ul li a:hover { color: var(--sand); }
+
+.footer-bottom {
+  padding-top: 28px;
+  border-top: 1px solid rgba(200,184,154,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-copy {
+  font-size: 11px;
+  color: rgba(245,240,232,0.25);
+  letter-spacing: 0.3px;
+}
+
+.footer-socials {
+  display: flex;
+  gap: 10px;
+}
+
+.social-btn {
+  width: 34px; height: 34px;
+  border: 1px solid rgba(200,184,154,0.15);
+  border-radius: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 13px;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.social-btn:hover {
+  border-color: var(--sand);
+  background: rgba(200,184,154,0.08);
+}
+
+/* Mobile nav */
+.mob-nav {
+  display: none;
+  position: fixed;
+  top: 70px; left: 0; right: 0;
+  background: var(--stone);
+  padding: 24px 6%;
+  flex-direction: column;
+  z-index: 999;
+  border-bottom: 1px solid rgba(200,184,154,0.1);
+}
+
+.mob-nav.open { display: flex; }
+
+.mob-nav a {
+  padding: 14px 0;
+  color: rgba(245,240,232,0.7);
+  text-decoration: none;
+  font-size: 14px;
+  border-bottom: 1px solid rgba(200,184,154,0.08);
+  transition: color 0.2s;
+}
+
+.mob-nav a:hover { color: var(--sand); }
+.mob-nav a:last-child { border: none; }
+
+/* ── RESPONSIVE ── */
+@media (max-width: 900px) {
+  #home { grid-template-columns: 1fr; }
+  .hero-right { display: none; }
+  .hero-left::after { display: none; }
+  #about { grid-template-columns: 1fr; }
+  .listings-grid { grid-template-columns: 1fr 1fr; }
+  .services-grid { grid-template-columns: 1fr; }
+  .testi-grid { grid-template-columns: 1fr; }
+  .contact-wrap { grid-template-columns: 1fr; }
+  .footer-top { grid-template-columns: 1fr; }
+  .nav-links { display: none; }
+  .hamburger { display: flex; }
+}
+
+@media (max-width: 600px) {
+  .listings-grid { grid-template-columns: 1fr; }
+  .frow { grid-template-columns: 1fr; }
+  .contact-form { padding: 28px 20px; }
+  section, #about, #contact { padding: 70px 5%; }
+  #listings, #services, #testimonials { padding: 70px 5%; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#home" class="logo">
+    <span class="logo-name">James Hartley</span>
+    <span class="logo-tag">Luxury Real Estate · Austin</span>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#listings">Listings</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact" class="nav-cta">Get In Touch</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMob()" id="hamBtn">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mob-nav" id="mobNav">
+  <a href="#listings" onclick="closeMob()">Featured Listings</a>
+  <a href="#services" onclick="closeMob()">Services & Fees</a>
+  <a href="#about" onclick="closeMob()">About James</a>
+  <a href="#testimonials" onclick="closeMob()">Client Reviews</a>
+  <a href="#contact" onclick="closeMob()">Get In Touch</a>
+</div>
+
+<!-- HERO -->
+<section id="home">
+  <div class="hero-left">
+    <div class="hero-eyebrow">Austin's Premier Real Estate Agent</div>
+    <h1 class="hero-h1">Find Your <em>Perfect</em><br/>Home in Austin</h1>
+    <p class="hero-sub">With 12 years of Austin market expertise and over $85M in transactions, James Hartley brings unmatched local knowledge to every buy and sell.</p>
+    <div class="hero-btns">
+      <a href="#listings" class="btn-primary">View Listings</a>
+      <a href="#contact" class="btn-ghost">Schedule a Call</a>
+    </div>
+    <div class="hero-stats">
+      <div>
+        <div class="stat-num">$85M+</div>
+        <div class="stat-label">Total Sales Volume</div>
+      </div>
+      <div>
+        <div class="stat-num">340+</div>
+        <div class="stat-label">Homes Sold</div>
+      </div>
+      <div>
+        <div class="stat-num">12</div>
+        <div class="stat-label">Years in Austin</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="hero-property-stack">
+      <div class="hero-prop-main">
+        <!-- Architectural SVG illustration -->
+        <svg class="arch-visual" viewBox="0 0 600 500" xmlns="http://www.w3.org/2000/svg">
+          <!-- Modern house outline -->
+          <rect x="100" y="200" width="400" height="220" fill="none" stroke="#c8b89a" stroke-width="1.5"/>
+          <polygon points="100,200 300,60 500,200" fill="none" stroke="#c8b89a" stroke-width="1.5"/>
+          <!-- Windows -->
+          <rect x="140" y="250" width="70" height="70" fill="none" stroke="#c8b89a" stroke-width="1"/>
+          <line x1="175" y1="250" x2="175" y2="320" stroke="#c8b89a" stroke-width="0.5"/>
+          <line x1="140" y1="285" x2="210" y2="285" stroke="#c8b89a" stroke-width="0.5"/>
+          <rect x="390" y="250" width="70" height="70" fill="none" stroke="#c8b89a" stroke-width="1"/>
+          <line x1="425" y1="250" x2="425" y2="320" stroke="#c8b89a" stroke-width="0.5"/>
+          <line x1="390" y1="285" x2="460" y2="285" stroke="#c8b89a" stroke-width="0.5"/>
+          <!-- Door -->
+          <rect x="255" y="300" width="90" height="120" fill="none" stroke="#c8b89a" stroke-width="1"/>
+          <circle cx="335" cy="360" r="4" fill="#c8b89a"/>
+          <!-- Chimney -->
+          <rect x="370" y="90" width="30" height="80" fill="none" stroke="#c8b89a" stroke-width="1"/>
+          <!-- Ground line -->
+          <line x1="60" y1="420" x2="540" y2="420" stroke="#c8b89a" stroke-width="1"/>
+          <!-- Trees -->
+          <line x1="560" y1="420" x2="560" y2="320" stroke="#c8b89a" stroke-width="1"/>
+          <ellipse cx="560" cy="300" rx="30" ry="40" fill="none" stroke="#c8b89a" stroke-width="1"/>
+          <line x1="60" y1="420" x2="60" y2="340" stroke="#c8b89a" stroke-width="1"/>
+          <ellipse cx="60" cy="315" rx="25" ry="35" fill="none" stroke="#c8b89a" stroke-width="1"/>
+          <!-- Decorative dots -->
+          <circle cx="300" cy="130" r="3" fill="#c8b89a" opacity="0.5"/>
+          <circle cx="280" cy="160" r="2" fill="#c8b89a" opacity="0.3"/>
+          <circle cx="320" cy="155" r="2" fill="#c8b89a" opacity="0.3"/>
+        </svg>
+        <div class="hero-prop-badge">
+          <div>
+            <div class="prop-badge-address">2847 Barton Hills Drive</div>
+            <div class="prop-badge-detail">4 bed · 3 bath · 2,840 sq ft · Austin, TX</div>
+          </div>
+          <div class="prop-badge-price">$1.2M</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LISTINGS -->
+<section id="listings">
+  <div class="section-eyebrow">Portfolio</div>
+  <h2 class="section-title">Featured Listings</h2>
+  <div class="listings-grid">
+
+    <!-- Card 1 -->
+    <div class="listing-card">
+      <div class="listing-visual" style="background: linear-gradient(135deg, #1e2a1e 0%, #2d3d2d 100%);">
+        <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+          <rect x="60" y="60" width="280" height="120" fill="none" stroke="#8aaa8a" stroke-width="1.2" opacity="0.5"/>
+          <polygon points="60,60 200,10 340,60" fill="none" stroke="#8aaa8a" stroke-width="1.2" opacity="0.5"/>
+          <rect x="90" y="90" width="45" height="45" fill="none" stroke="#8aaa8a" stroke-width="0.8" opacity="0.4"/>
+          <rect x="265" y="90" width="45" height="45" fill="none" stroke="#8aaa8a" stroke-width="0.8" opacity="0.4"/>
+          <rect x="170" y="110" width="60" height="70" fill="none" stroke="#8aaa8a" stroke-width="0.8" opacity="0.4"/>
+          <line x1="40" y1="180" x2="360" y2="180" stroke="#8aaa8a" stroke-width="0.8" opacity="0.3"/>
+        </svg>
+        <div class="listing-tag">For Sale</div>
+      </div>
+      <div class="listing-body">
+        <div class="listing-price">$1,245,000</div>
+        <div class="listing-address">2847 Barton Hills Dr<br/>Austin, TX 78704</div>
+        <div class="listing-specs">
+          <div class="spec-item"><span class="spec-icon">🛏</span> 4 beds</div>
+          <div class="spec-item"><span class="spec-icon">🚿</span> 3 baths</div>
+          <div class="spec-item"><span class="spec-icon">📐</span> 2,840 sqft</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 2 -->
+    <div class="listing-card">
+      <div class="listing-visual" style="background: linear-gradient(135deg, #1a1e2a 0%, #252d3d 100%);">
+        <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+          <rect x="40" y="50" width="320" height="130" fill="none" stroke="#8a9aaa" stroke-width="1.2" opacity="0.5"/>
+          <rect x="40" y="30" width="320" height="25" fill="none" stroke="#8a9aaa" stroke-width="1" opacity="0.4"/>
+          <line x1="40" y1="50" x2="360" y2="50" stroke="#8a9aaa" stroke-width="0.5" opacity="0.3"/>
+          <rect x="70" y="80" width="50" height="50" fill="none" stroke="#8a9aaa" stroke-width="0.8" opacity="0.4"/>
+          <rect x="175" y="80" width="50" height="50" fill="none" stroke="#8a9aaa" stroke-width="0.8" opacity="0.4"/>
+          <rect x="280" y="80" width="50" height="50" fill="none" stroke="#8a9aaa" stroke-width="0.8" opacity="0.4"/>
+          <rect x="170" y="140" width="60" height="40" fill="none" stroke="#8a9aaa" stroke-width="0.8" opacity="0.4"/>
+          <line x1="20" y1="180" x2="380" y2="180" stroke="#8a9aaa" stroke-width="0.8" opacity="0.3"/>
+        </svg>
+        <div class="listing-tag">For Sale</div>
+      </div>
+      <div class="listing-body">
+        <div class="listing-price">$875,000</div>
+        <div class="listing-address">514 West 6th Street, #12<br/>Austin, TX 78701</div>
+        <div class="listing-specs">
+          <div class="spec-item"><span class="spec-icon">🛏</span> 3 beds</div>
+          <div class="spec-item"><span class="spec-icon">🚿</span> 2 baths</div>
+          <div class="spec-item"><span class="spec-icon">📐</span> 1,920 sqft</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Card 3 -->
+    <div class="listing-card">
+      <div class="listing-visual" style="background: linear-gradient(135deg, #2a1e1a 0%, #3d2d25 100%);">
+        <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg">
+          <rect x="80" y="70" width="240" height="110" fill="none" stroke="#aa8a7a" stroke-width="1.2" opacity="0.5"/>
+          <polygon points="80,70 200,20 320,70" fill="none" stroke="#aa8a7a" stroke-width="1.2" opacity="0.5"/>
+          <rect x="100" y="100" width="55" height="55" fill="none" stroke="#aa8a7a" stroke-width="0.8" opacity="0.4"/>
+          <rect x="245" y="100" width="55" height="55" fill="none" stroke="#aa8a7a" stroke-width="0.8" opacity="0.4"/>
+          <rect x="168" y="120" width="64" height="60" fill="none" stroke="#aa8a7a" stroke-width="0.8" opacity="0.4"/>
+          <rect x="240" y="30" width="22" height="50" fill="none" stroke="#aa8a7a" stroke-width="0.8" opacity="0.3"/>
+          <line x1="40" y1="180" x2="360" y2="180" stroke="#aa8a7a" stroke-width="0.8" opacity="0.3"/>
+        </svg>
+        <div class="listing-tag sold">Recently Sold</div>
+      </div>
+      <div class="listing-body">
+        <div class="listing-price">$2,100,000</div>
+        <div class="listing-address">19 Westlake Hills Pkwy<br/>Westlake Hills, TX 78746</div>
+        <div class="listing-specs">
+          <div class="spec-item"><span class="spec-icon">🛏</span> 5 beds</div>
+          <div class="spec-item"><span class="spec-icon">🚿</span> 4 baths</div>
+          <div class="spec-item"><span class="spec-icon">📐</span> 4,200 sqft</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-left">
+    <div class="about-card-wrap">
+      <div class="about-agent-card">
+        <div class="agent-initials">JH</div>
+        <div class="agent-name">James Hartley</div>
+        <div class="agent-title">Licensed Realtor · Austin, TX</div>
+        <div class="agent-bio">
+          "My job isn't just to sell homes — it's to make sure every client finds a place where their life makes sense. Austin is a city I know block by block, and I bring that knowledge to every transaction I handle."
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="about-right">
+    <div class="section-eyebrow">About James</div>
+    <h2 class="section-title">12 Years. 340+ Homes.<br/>One City.</h2>
+    <p class="about-text">James Hartley has been one of Austin's most trusted real estate agents since 2012. Specializing in residential sales across Travis County, he's helped hundreds of families and investors navigate one of America's fastest-growing real estate markets.</p>
+    <p class="about-text">Whether you're a first-time buyer, relocating from out of state, or selling a luxury property, James provides the market intelligence and personal attention that delivers results.</p>
+    <div class="credentials">
+      <div class="cred"><div class="cred-mark">✓</div> Licensed Texas Real Estate Agent (TREC #612847)</div>
+      <div class="cred"><div class="cred-mark">✓</div> Certified Luxury Home Marketing Specialist (CLHMS)</div>
+      <div class="cred"><div class="cred-mark">✓</div> Member, Austin Board of Realtors (ABOR)</div>
+      <div class="cred"><div class="cred-mark">✓</div> Top 5% of Austin agents by sales volume — 2021, 2022, 2023</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="section-eyebrow">What I Offer</div>
+  <h2 class="section-title">Services & Fees</h2>
+  <div class="services-grid">
+    <div class="service-cell">
+      <div class="service-num">01</div>
+      <div class="service-name">Buyer Representation</div>
+      <div class="service-desc">Full-service buyer's agent support from property search to closing. I handle negotiations, inspections, and paperwork — you focus on finding the right home.</div>
+      <div class="service-price-tag">2.5–3% of purchase price</div>
+    </div>
+    <div class="service-cell">
+      <div class="service-num">02</div>
+      <div class="service-name">Seller Representation</div>
+      <div class="service-desc">Professional listing, staging consultation, photography, MLS exposure, and aggressive marketing to get your home sold fast and at the right price.</div>
+      <div class="service-price-tag">2.5–3% of sale price</div>
+    </div>
+    <div class="service-cell">
+      <div class="service-num">03</div>
+      <div class="service-name">Investment Property</div>
+      <div class="service-desc">Identify high-ROI rental properties, multi-family units, and fix-and-flip opportunities across Austin's most appreciating neighborhoods.</div>
+      <div class="service-price-tag">Custom fee structure</div>
+    </div>
+    <div class="service-cell">
+      <div class="service-num">04</div>
+      <div class="service-name">Relocation Services</div>
+      <div class="service-desc">Moving to Austin from out of state? I'll give you a full neighborhood overview, school district guide, and virtual property tours before you arrive.</div>
+      <div class="service-price-tag">Included with purchase</div>
+    </div>
+    <div class="service-cell">
+      <div class="service-num">05</div>
+      <div class="service-name">Market Valuation</div>
+      <div class="service-desc">Free comparative market analysis (CMA) for your property. Understand exactly what your home is worth before you list or buy.</div>
+      <div class="service-price-tag">Free — No obligation</div>
+    </div>
+    <div class="service-cell">
+      <div class="service-num">06</div>
+      <div class="service-name">Property Management</div>
+      <div class="service-desc">Full rental management for investors — tenant screening, rent collection, maintenance coordination, and monthly reporting.</div>
+      <div class="service-price-tag">8–10% of monthly rent</div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="section-eyebrow">Client Stories</div>
+  <h2 class="section-title">What Clients Say</h2>
+  <div class="testi-grid">
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <span class="quote-mark">"</span>
+      <div class="testi-text">James found us our home in Barton Hills in under three weeks. He knew every street, every school, every HOA — it felt like having a best friend who happened to be an expert realtor.</div>
+      <div class="testi-author">
+        <div class="testi-avatar">RK</div>
+        <div>
+          <div class="testi-name">Rachel K.</div>
+          <div class="testi-detail">Buyer · Barton Hills, Austin</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <span class="quote-mark">"</span>
+      <div class="testi-text">We listed our Westlake home on a Friday. By Monday we had four offers above asking price. James's marketing strategy was unlike anything I've seen in 20 years of buying and selling.</div>
+      <div class="testi-author">
+        <div class="testi-avatar">MT</div>
+        <div>
+          <div class="testi-name">Michael T.</div>
+          <div class="testi-detail">Seller · Westlake Hills, TX</div>
+        </div>
+      </div>
+    </div>
+    <div class="testi-card">
+      <div class="stars">★★★★★</div>
+      <span class="quote-mark">"</span>
+      <div class="testi-text">Relocated from New York with two weeks notice. James handled everything remotely — virtual tours, neighborhood walkthroughs on FaceTime, even recommended our moving company. Truly above and beyond.</div>
+      <div class="testi-author">
+        <div class="testi-avatar">SP</div>
+        <div>
+          <div class="testi-name">Sarah P.</div>
+          <div class="testi-detail">Relocation Buyer · South Congress</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-wrap">
+    <div class="contact-left">
+      <div class="section-eyebrow">Let's Talk</div>
+      <h2 class="section-title">Ready to Buy,<br/>Sell, or Invest?</h2>
+      <p class="contact-intro">Whether you're just exploring or ready to make a move, reach out for a free, no-pressure consultation. I'll give you honest advice about what the Austin market looks like right now.</p>
+      <div class="contact-details">
+        <div class="contact-detail">
+          <div class="contact-icon-wrap">📞</div>
+          <div class="contact-detail-text"><a href="tel:5124880022">(512) 488-0022</a></div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon-wrap">✉️</div>
+          <div class="contact-detail-text"><a href="mailto:james@hartleyrealty.com">james@hartleyrealty.com</a></div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon-wrap">📍</div>
+          <div class="contact-detail-text">400 W. 15th Street, Suite 400<br/>Austin, TX 78701</div>
+        </div>
+        <div class="contact-detail">
+          <div class="contact-icon-wrap">🕐</div>
+          <div class="contact-detail-text">Mon–Sat: 8am – 7pm<br/>Sunday: By appointment</div>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <div class="contact-form" id="contactForm">
+        <div class="form-heading">Send a Message</div>
+        <div class="form-sub">I'll get back to you within 2 hours during business hours.</div>
+
+        <div class="frow">
+          <div class="fg">
+            <label>First Name *</label>
+            <input type="text" id="fn" placeholder="John"/>
+            <span class="err-msg" id="fnErr">Required.</span>
+          </div>
+          <div class="fg">
+            <label>Last Name *</label>
+            <input type="text" id="ln" placeholder="Smith"/>
+            <span class="err-msg" id="lnErr">Required.</span>
+          </div>
+        </div>
+
+        <div class="frow">
+          <div class="fg">
+            <label>Email *</label>
+            <input type="email" id="em" placeholder="you@email.com"/>
+            <span class="err-msg" id="emErr">Enter a valid email.</span>
+          </div>
+          <div class="fg">
+            <label>Phone</label>
+            <input type="tel" id="ph" placeholder="(512) 000-0000"/>
+          </div>
+        </div>
+
+        <div class="fg">
+          <label>I'm looking to… *</label>
+          <select id="intent">
+            <option value="">— Select —</option>
+            <option>Buy a home</option>
+            <option>Sell my home</option>
+            <option>Buy an investment property</option>
+            <option>Relocate to Austin</option>
+            <option>Get a free market valuation</option>
+            <option>Learn about property management</option>
+          </select>
+          <span class="err-msg" id="intentErr">Please select an option.</span>
+        </div>
+
+        <div class="fg">
+          <label>Budget / Price Range</label>
+          <select id="budget">
+            <option value="">— Select range —</option>
+            <option>Under $500,000</option>
+            <option>$500,000 – $800,000</option>
+            <option>$800,000 – $1.2M</option>
+            <option>$1.2M – $2M</option>
+            <option>$2M+</option>
+          </select>
+        </div>
+
+        <div class="fg">
+          <label>Message</label>
+          <textarea id="msg" placeholder="Tell me a bit about what you're looking for — neighborhood, timeline, must-haves..."></textarea>
+        </div>
+
+        <button class="form-submit" onclick="submitContact()">Send Message</button>
+      </div>
+
+      <div class="form-confirm" id="formConfirm">
+        <div class="confirm-ring">✓</div>
+        <div class="confirm-title">Message Received</div>
+        <div class="confirm-text" id="confirmTxt"></div>
+        <button class="reset-btn" onclick="resetContact()">Send Another Message</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <a href="#home" class="logo" style="text-decoration:none;">
+        <span class="logo-name">James Hartley</span>
+        <span class="logo-tag">Luxury Real Estate · Austin</span>
+      </a>
+      <p class="footer-brand-text">Austin's trusted real estate partner since 2012. Helping buyers, sellers, and investors make confident decisions in one of America's most dynamic markets.</p>
+    </div>
+    <div class="footer-col">
+      <h5>Quick Links</h5>
+      <ul>
+        <li><a href="#listings">Featured Listings</a></li>
+        <li><a href="#services">Services & Fees</a></li>
+        <li><a href="#about">About James</a></li>
+        <li><a href="#testimonials">Client Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contact</h5>
+      <ul>
+        <li><a href="tel:5124880022">(512) 488-0022</a></li>
+        <li><a href="mailto:james@hartleyrealty.com">james@hartleyrealty.com</a></li>
+        <li><a href="#">400 W. 15th St, Suite 400</a></li>
+        <li><a href="#">Austin, TX 78701</a></li>
+        <li><a href="#">TREC License #612847</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <div class="footer-copy">© 2026 James Hartley Real Estate. All rights reserved. · Equal Housing Opportunity</div>
+    <div class="footer-socials">
+      <a href="#" class="social-btn">in</a>
+      <a href="#" class="social-btn">ig</a>
+      <a href="#" class="social-btn">fb</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMob() {
+  document.getElementById('mobNav').classList.toggle('open');
+}
+function closeMob() {
+  document.getElementById('mobNav').classList.remove('open');
+}
+
+function submitContact() {
+  const fields = [
+    { id: 'fn',     errId: 'fnErr',     check: v => v.trim().length > 0 },
+    { id: 'ln',     errId: 'lnErr',     check: v => v.trim().length > 0 },
+    { id: 'em',     errId: 'emErr',     check: v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) },
+    { id: 'intent', errId: 'intentErr', check: v => v !== '' },
+  ];
+
+  let valid = true;
+  fields.forEach(f => {
+    const el = document.getElementById(f.id);
+    const err = document.getElementById(f.errId);
+    if (!f.check(el.value)) {
+      el.classList.add('error');
+      err.classList.add('show');
+      valid = false;
+    } else {
+      el.classList.remove('error');
+      err.classList.remove('show');
+    }
+  });
+
+  if (!valid) return;
+
+  const name   = document.getElementById('fn').value.trim();
+  const intent = document.getElementById('intent').value;
+  const budget = document.getElementById('budget').value;
+
+  document.getElementById('confirmTxt').innerHTML = `
+    Thank you, <strong>${name}</strong>! I've received your enquiry about <strong>${intent.toLowerCase()}</strong>${budget ? ' in the <strong>' + budget + '</strong> range' : ''}.
+    <br/><br/>I'll be in touch within 2 hours. In the meantime, feel free to call me directly at <strong>(512) 488-0022</strong>.
+  `;
+
+  document.getElementById('contactForm').style.display = 'none';
+  document.getElementById('formConfirm').classList.add('show');
+  document.getElementById('formConfirm').scrollIntoView({ behavior: 'smooth', block: 'center' });
+}
+
+function resetContact() {
+  document.getElementById('contactForm').style.display = 'block';
+  document.getElementById('formConfirm').classList.remove('show');
+  ['fn','ln','em','ph','intent','budget','msg'].forEach(id => {
+    document.getElementById(id).value = '';
+    document.getElementById(id).classList && document.getElementById(id).classList.remove('error');
+  });
+}
+
+['fn','ln','em','intent'].forEach(id => {
+  const el = document.getElementById(id);
+  if (el) el.addEventListener('input', function() {
+    this.classList.remove('error');
+    const err = document.getElementById(id + 'Err');
+    if (err) err.classList.remove('show');
+  });
+});
+</script>
+</body>
+</html>
